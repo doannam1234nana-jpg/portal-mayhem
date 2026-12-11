@@ -539,4 +539,9 @@ EcoTab:CreateButton({
 EcoTab:CreateButton({
     Name = "Đóng / Xóa Menu",
     Callback = function()
-        AutoFarmAllLoop
+        AutoFarmAllLoop = false
+        AutoSellLoop = false
+        AutoSellAllLoop = false
+        Rayfield:Destroy()
+    end,
+})
